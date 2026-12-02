@@ -14,6 +14,18 @@ Alongside that: firmware and hardware debugging, PCB modifications, fine-pitch s
 
 We've worked in medical, mobility, gaming, consumer electronics and power management for commercial transportation, with more than 40 years of combined experience across the team. Mentoring and teaching young engineers is part of how we work.
 
+## NZ University
+
+Our open courses for learning firmware and hardware engineering, the same material we use to teach. Each course is an [Obsidian](https://obsidian.md) vault of linked concept notes, plus hands-on labs and Anki flashcards. Code is MIT-licensed and notes are CC BY 4.0. Questions and suggestions are welcome in each repo's Discussions.
+
+| Course | What it covers |
+|---|---|
+| [Embedded C](https://github.com/NielsonZoltan/NZ-University-Embedded-C-Course) | C and STM32 firmware, from bits and pointers to peripherals, interrupts, linker scripts and HAL/LL/CMSIS, on a NUCLEO-L412KB. Start here |
+| [Motor Control](https://github.com/NielsonZoltan/NZ-University-Motor-Control-Course) | Driving BLDC motors: timers, PWM, current sensing and gate drivers. Follows Embedded C |
+| [Hardware](https://github.com/NielsonZoltan/NZ-University-Hardware-Course) | Electronics and PCB design, with hardware tips and tricks |
+
+Behind the courses: [NZ-University-Tools](https://github.com/NielsonZoltan/NZ-University-Tools) (Anki sync, course scaffold, vault checks) and [NZ-University-Course-Template](https://github.com/NielsonZoltan/NZ-University-Course-Template) (the starting point for a new course).
+
 ## Open source
 
 | Project | What it is |
